@@ -1,0 +1,10 @@
+Logic depth = longest path in 2-input gates and inverters (Yosys ltp), smallest-area netlist of 1-4 ABC passes. Area of the same netlist (GE) as a check.
+PRESENT round (data path, reference)     depth   6   area   731.52 GE
+PRESENT-128 key update                   depth   6   area    77.97 GE
+Imdad et al. key update                  depth   7   area   455.81 GE
+ChaoticSCHED light                       depth   8   area   353.17 GE
+ChaoticSCHED medium                      depth  15   area   816.05 GE
+ChaoticSCHED 14 S-boxes                  depth  22   area  1269.68 GE
+ChaoticSCHED full                        depth  22   area  1760.95 GE
+TentLogiX S-box alone                    depth   7   area    75.95 GE
+PRESENT S-box alone                      depth   6   area    30.65 GE

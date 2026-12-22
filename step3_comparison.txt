@@ -1,0 +1,11 @@
+S-box                                 bij fixed  DU     DP  NL     LP  BU deg    SAC BIC-SAC
+TentLogiX (new, x0=0.18, mu=1.45)       T     0   4 0.1250   8 0.2500  12   4  0.495   0.537
+TentLogiX (ePrint, x0=0.66, mu=4.5)     T     1   8 0.2500   6 0.3125  14   4  0.500   0.537
+Thakor et al. (chaos, JISA 2023)        T     0   8 0.2500   8 0.2500  16   4  0.540   0.507
+Bakr and Korany (chaos, IJT 2024)       T     0   8 0.2500   8 0.2500  16   4  0.500   0.522
+Ascon                                   T     0   8 0.2500   8 0.2500  16   2  0.620   0.520
+ICEPOLE                                 T     0   8 0.2500   8 0.2500  18   4  0.425   0.550
+PRIMATE                                 T     0   2 0.0625  12 0.1250   2   2  0.540   0.510
+Shamash                                 T     1   2 0.0625  12 0.1250   2   2  0.600   0.500
+
+DP = DU/32, LP = max|Walsh|/64 (bias), NL = 16 - max|Walsh|/2, BU = boomerang uniformity.

@@ -1,0 +1,3 @@
+medium, x^-1 XOR 7             depth  16   area   820.03 GE
+full, x^-1 XOR 7               depth  22   area  1789.48 GE
+x^-1 XOR 7 S-box alone         depth   7   area    73.60 GE

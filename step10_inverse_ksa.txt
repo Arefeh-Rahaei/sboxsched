@@ -1,0 +1,18 @@
+TentLogiX    DU 4 NL 8 BU 12 deg 4 fixed 0 opp 1 | weight -log2 DP 3, branch number 2
+x^-1 XOR 7   DU 2 NL 10 BU 2 deg 4 fixed 0 opp 0 | weight -log2 DP 4, branch number 2
+x^-1 XOR 3   DU 2 NL 10 BU 2 deg 4 fixed 0 opp 0 | weight -log2 DP 4, branch number 2
+
+Key avalanche (% of round-key bits changed; 100 keys x 128 bits) and key-schedule logic per update
+S-box        version   KS GE cipher | RK9   RK17  RK32 | first RK >= 45%
+TentLogiX    light     349.5  1.15x |  17.3  38.5  49.9 | 22
+TentLogiX    medium    805.2  1.39x |  31.0  48.4  50.0 | 15
+TentLogiX    heavy    1260.9  1.63x |  33.5  49.3  49.9 | 14
+TentLogiX    full     1716.6  1.87x |  39.6  49.9  50.0 | 11
+x^-1 XOR 7   light     344.8  1.14x |  17.5  38.9  50.0 | 21
+x^-1 XOR 7   medium    786.4  1.38x |  31.0  48.5  50.1 | 15
+x^-1 XOR 7   heavy    1228.0  1.61x |  33.3  49.2  50.0 | 14
+x^-1 XOR 7   full     1669.6  1.85x |  39.4  50.0  50.0 | 11
+x^-1 XOR 3   light     353.5  1.15x |  17.4  39.1  49.9 | 21
+x^-1 XOR 3   medium    821.1  1.40x |  31.2  48.5  50.0 | 15
+x^-1 XOR 3   heavy    1288.8  1.64x |  33.2  49.3  49.9 | 14
+x^-1 XOR 3   full     1756.4  1.89x |  39.1  50.0  50.0 | 11

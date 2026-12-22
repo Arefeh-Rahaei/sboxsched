@@ -1,0 +1,15 @@
+1) ablation (100 random keys x 128 key bits, seed 11)
+   Imdad et al. (PRESENT S-boxes on w2, no top S-boxes)       RK9  23.0  RK17  40.3  first RK >= 45%: 21
+   Imdad et al. + two PRESENT S-boxes after the rotation      RK9  25.5  RK17  43.1  first RK >= 45%: 19
+   TentLogiX layer on w2, no top S-boxes                      RK9  28.6  RK17  46.7  first RK >= 45%: 16
+   ChaoticSCHED medium (TentLogiX on w2 + two top S-boxes)    RK9  31.0  RK17  48.4  first RK >= 45%: 15
+
+2) key bits whose flip changes all 32 round keys by one fixed difference for 8 random keys (linear key bits)
+   PRESENT-128            0
+   Imdad et al.           0
+   ChaoticSCHED light     0
+   ChaoticSCHED medium    0
+   ChaoticSCHED full      0
+   medium, no reversal    0
+
+3) test vectors (medium version) written to step6_test_vectors_medium.txt

@@ -1,0 +1,12 @@
+PRESENT (4-bit, reference)             30.65 GE   gates= 23  AND=5 NAND=8 NOR=2 NOT=1 OR=4 XNOR=3
+TentLogiX (new, x0=0.18, mu=1.45)      75.95 GE   gates= 69  AND=12 NAND=37 NOR=7 NOT=4 OR=8 XNOR=1
+TentLogiX (ePrint, x0=0.66, mu=4.5)    73.58 GE   gates= 63  AND=20 NAND=25 NOR=4 NOT=3 OR=10 XNOR=1
+Thakor et al. (chaos, JISA 2023)       68.30 GE   gates= 63  AND=16 NAND=41 NOT=5 XNOR=1
+Bakr and Korany (chaos, IJT 2024)      80.27 GE   gates= 74  AND=15 NAND=43 NOR=2 NOT=5 OR=9
+Ascon                                  36.01 GE   gates= 25  AND=3 NAND=10 NOR=2 NOT=2 OR=2 XNOR=3 XOR=3
+ICEPOLE                                51.95 GE   gates= 47  AND=12 NAND=21 NOR=5 NOT=3 OR=6
+PRIMATE                                48.01 GE   gates= 33  AND=5 NAND=10 NOR=6 NOT=2 OR=2 XNOR=8
+Shamash                                64.30 GE   gates= 49  AND=15 NAND=19 NOT=4 OR=5 XNOR=6
+
+GE: NAND/NOR 1, AND/OR 1.33, XOR/XNOR 2.67, NOT 0.67 (UMC 180nm values from the SKINNY paper).
+Same Yosys+ABC flow for every S-box; best of 1-4 ABC passes.

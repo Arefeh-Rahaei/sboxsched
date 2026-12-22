@@ -1,0 +1,19 @@
+f(x) == f(1-x) exactly in floating point for 168642 of 200000 random (x, mu) pairs
+successful runs 178649, distinct S-boxes 139490, duplicate runs 39159; runs whose mirror partner (1-x0, mu) gives the identical S-box: 39149 pairs
+S-boxes with DU 4 and NL 8 (all (x0, mu) that generate them):
+   fixed points []  sources [(0.18, 1.45)]
+   fixed points [0, 1, 2, 28]  sources [(0.005, 6.3)]
+   fixed points []  sources [(0.585, 6.7)]
+   fixed points [5]  sources [(0.468, 8.5)]
+preprint S-box (0.66, 4.5) is among the searched S-boxes: True
+share of S-boxes per (DU, NL) class, search vs random:
+   (4, 8)     0.00%    0.00%
+   (6, 10)    0.00%    0.00%
+   (6, 8)    12.54%   12.15%
+   (6, 6)     8.63%    8.60%
+   (6, 4)     0.18%    0.18%
+   (8, 8)    20.20%   20.25%
+   (8, 6)    39.40%   39.90%
+   (8, 4)     2.59%    2.47%
+   other     16.45%   16.45%
+total variation distance 0.0055; chi-square 22.9 with 8 degrees of freedom, p = 0.0035

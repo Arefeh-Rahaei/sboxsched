@@ -1,0 +1,12 @@
+Random 64-bit word: ones = 32 +- 4.0 (one standard deviation)
+Exact pass rate of the frequency test for random bits: 64 bits 99.19%, 2,048 bits 99.03%
+
+Key schedule   | zero key RK2-5   | one key RK2-5    | freq 2048 | HW avg | bit diff min-max
+PRESENT-128    | [4, 4, 7, 6]     | [58, 60, 54, 56] |    70.5% | 49.88% | 49.9-50.4%
+Imdad et al.   | [36, 23, 31, 33] | [44, 32, 33, 40] |    98.9% | 50.03% | 49.7-50.4%
+Full           | [25, 33, 32, 27] | [33, 38, 30, 34] |    99.3% | 50.00% | 49.7-50.4%
+Heavy          | [29, 28, 34, 33] | [37, 39, 29, 34] |    99.0% | 50.04% | 49.5-50.3%
+Medium         | [28, 31, 28, 29] | [30, 26, 35, 36] |    99.1% | 49.99% | 49.7-50.5%
+Light          | [23, 34, 32, 33] | [24, 33, 28, 38] |    98.8% | 49.99% | 49.6-50.3%
+Heavy 99.22
+Light 99.12

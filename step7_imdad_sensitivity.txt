@@ -1,0 +1,33 @@
+1) Table 11 one-bit key pair: total round-key bit difference (paper: PRESENT-128 16, Imdad et al. 779)
+   convention                                                 PRESENT  Imdad (ours)
+   RK1..RK32: key + 31 updates, i = 1..31 (ours, PRESENT)        17     744
+   RK2..RK32: 31 updates only, i = 1..31                         16     743
+   32 updates, i = 1..32, key not counted                        19     771
+   RK1..RK32 with i = 0..30                                      40     713
+   32 updates, i = 0..31, key not counted                        41     748
+
+   Imdad variants, convention RK1..RK32 (ours) / 31 updates only:
+   full 32-bit bit reversal (ours)    0x9E3779B9 (ours)    744 /   743
+   full 32-bit bit reversal (ours)    0x61C88647           717 /   716
+   full 32-bit bit reversal (ours)    0x19E3779B           752 /   751
+   bit reversal inside each byte      0x9E3779B9 (ours)    786 /   785
+   bit reversal inside each byte      0x61C88647           840 /   839
+   bit reversal inside each byte      0x19E3779B           815 /   814
+   byte-order reversal                0x9E3779B9 (ours)    895 /   894
+   byte-order reversal                0x61C88647           872 /   871
+   byte-order reversal                0x19E3779B           871 /   870
+   bit reversal inside each nibble    0x9E3779B9 (ours)    733 /   732
+   bit reversal inside each nibble    0x61C88647           797 /   796
+   bit reversal inside each nibble    0x19E3779B           787 /   786
+   swap of 16-bit halves              0x9E3779B9 (ours)    795 /   794
+   swap of 16-bit halves              0x61C88647           757 /   756
+   swap of 16-bit halves              0x19E3779B           803 /   802
+
+2) key avalanche of Imdad et al. under other choices (100 random keys x 128 bits, seed 11, as step6)
+   full 32-bit bit reversal (ours)    0x9E3779B9 (ours)  RK9  23.0  RK17  40.3  RK32  50.0  first RK >= 45%: 21
+   bit reversal inside each byte      0x9E3779B9 (ours)  RK9  41.3  RK17  50.0  RK32  50.0  first RK >= 45%: 10
+   byte-order reversal                0x9E3779B9 (ours)  RK9  42.9  RK17  50.1  RK32  50.0  first RK >= 45%: 10
+   bit reversal inside each nibble    0x9E3779B9 (ours)  RK9  23.4  RK17  49.1  RK32  50.1  first RK >= 45%: 15
+   swap of 16-bit halves              0x9E3779B9 (ours)  RK9  35.2  RK17  50.0  RK32  50.0  first RK >= 45%: 12
+   full 32-bit bit reversal (ours)    0x61C88647         RK9  22.9  RK17  40.2  RK32  50.0  first RK >= 45%: 21
+   full 32-bit bit reversal (ours)    0x19E3779B         RK9  22.9  RK17  40.2  RK32  49.9  first RK >= 45%: 21

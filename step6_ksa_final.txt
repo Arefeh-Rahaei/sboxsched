@@ -1,0 +1,45 @@
+Imdad Table 11 key pair, total round-key bit difference: PRESENT-128 17 (paper 16), Imdad et al. 744 (paper 779)
+
+1) key bits never affecting a round key (20 keys) / round-key bits always 0 or always 1 (2000 keys)
+   PRESENT-128              unused: none; constant bits: 0
+   Imdad et al.             unused: none; constant bits: 0
+   ChaoticSCHED light       unused: none; constant bits: 0
+   ChaoticSCHED medium      unused: none; constant bits: 0
+   ChaoticSCHED 14 S-boxes  unused: none; constant bits: 0
+   ChaoticSCHED full        unused: none; constant bits: 0
+   medium, no reversal      unused: none; constant bits: 0
+
+2) area and key avalanche (% of round-key bits changed by a 1-bit key flip; 100 keys x 128 bits)
+   scheme                     KS GE cipher | RK5   RK9  RK17  RK32 | first RK >= 45%
+   PRESENT-128                 74.6  1.00x |   1.1   1.4   2.0   3.0 | --
+   Imdad et al.               442.8  1.20x |  10.5  23.0  40.3  50.0 | 21
+   ChaoticSCHED light         349.5  1.15x |   6.3  17.3  38.5  49.9 | 22
+   ChaoticSCHED medium        805.2  1.39x |  13.9  31.0  48.4  50.0 | 15
+   ChaoticSCHED 14 S-boxes   1260.9  1.63x |  16.1  33.5  49.3  49.9 | 14
+   ChaoticSCHED full         1716.6  1.87x |  21.5  39.6  49.9  50.0 | 11
+   medium, no reversal        805.2  1.39x |   5.5  12.7  31.4  49.7 | 25
+
+3) special keys: Hamming weight of RK1..RK6
+   all-zero key  PRESENT-128                0   4   4   7   6  11
+   all-zero key  Imdad et al.               0  36  23  31  33  33
+   all-zero key  ChaoticSCHED light         0  23  34  32  33  37
+   all-zero key  ChaoticSCHED medium        0  28  31  28  29  37
+   all-zero key  ChaoticSCHED 14 S-boxes    0  29  28  34  33  29
+   all-zero key  ChaoticSCHED full          0  25  33  32  27  31
+   all-zero key  medium, no reversal        0  34  35  35  28  28
+   all-one key   PRESENT-128               64  58  60  54  56  51
+   all-one key   Imdad et al.              64  44  32  33  40  30
+   all-one key   ChaoticSCHED light        64  24  33  28  38  23
+   all-one key   ChaoticSCHED medium       64  30  26  35  36  28
+   all-one key   ChaoticSCHED 14 S-boxes   64  37  39  29  34  32
+   all-one key   ChaoticSCHED full         64  33  38  30  34  29
+   all-one key   medium, no reversal       64  30  26  32  27  33
+
+4) 1000 random keys x 32 round keys: frequency test pass / average Hamming weight / bit difference
+   PRESENT-128               99.17% | 49.88% | 49.9..50.4%
+   Imdad et al.              99.27% | 49.97% | 49.5..50.3%
+   ChaoticSCHED light        99.22% | 50.01% | 49.5..50.5%
+   ChaoticSCHED medium       99.13% | 50.01% | 49.7..50.3%
+   ChaoticSCHED 14 S-boxes   99.27% | 50.05% | 49.5..50.5%
+   ChaoticSCHED full         99.13% | 49.99% | 49.6..50.4%
+   medium, no reversal       99.14% | 50.02% | 49.4..50.5%
