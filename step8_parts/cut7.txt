@@ -1,0 +1,2 @@
+S-box weights -log2 DP: PRESENT 2 (branch number 3), TentLogiX 3 (branch number 2). Time limit 900 s per solve.
+heavy                      r=1: 0; r=2: 0; r=3: 0; r=4: 0; r=5: 0; r=6: 6; r=7: 6; r=8: 12; r=9: 15; r=10: 18; r=11: 18; r=12: >=21 (best 23.999999999999503); r=13: 24; r=14: >=24 (best 39.0); r=15: 27; r=16: >=27 (best 33.00000000000001)

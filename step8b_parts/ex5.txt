@@ -1,0 +1,2 @@
+Exact S-box patterns. Weights -log2 DP / branch numbers: PRESENT (2.0, 3), TentLogiX (3.0, 2), inverse x^-1 XOR 7 (4.0, 2). Time limit 900 s per run.
+full                       r=1: 0; r=2: 0; r=3: 0; r=4: 0; r=5: 3; r=6: 9; r=7: >=9 (best 18.0); r=8: >=12 (best 21.0); r=9: >=12 (best 48.0); r=10: >=15 (best 39.0); r=11: >=15 (best 78.0); r=12: >=18 (best 81.0); r=13: >=18 (best 75.0); r=14: >=21 (best 102.0); r=15: >=21 (best 78.0); r=16: >=24 (best 126.0)

@@ -37,7 +37,7 @@ Run every script from this folder, for example `python step3_compare.py`.
 | Figure 2 (key avalanche) | `step6_final_ksa.py`, then `step5_plot.py` | `step6_avalanche.csv`, `paper/fig_avalanche.pdf` |
 | Table 5 (bit permutations) and the key pair of Imdad et al. | `step7_imdad_sensitivity.py`, `step7b_reversal_all.py` | `step7_imdad_sensitivity.txt`, `step7b_reversal_all.txt` |
 | Table 6 (special keys and statistical tests) | `step13_table6.py`, `step12_special_freq.py` | `step13_table6.txt`, `step12_special_freq.txt` |
-| Table 7 (related-key bounds) | `step8b_related_key_exact.py` | `step8b_parts/` |
+| Table 7 (related-key bounds) | `step8b_related_key_exact.py`, `step8_related_key.py`, then `step8c_combine.py` | `step8b_parts/`, `step8_parts/`, `step8c_combined.txt` |
 | Table 8 (area, depth, area x delay, avalanche) | `step6_final_ksa.py`, `step7c_depth.py`, `step10_inverse_ksa.py`, `step14_depth_inverse.py` | `step6_ksa_final.txt`, `step7c_depth.txt`, `step10_inverse_ksa.txt`, `step14_depth_inverse.txt` |
 | Tables A.1 and A.2 (test vectors), register after each step | `step6_extra_checks.py`, `step15_vectors_inverse.py` | `step6_test_vectors_medium.txt`, `step15_vectors_inverse.txt` |
 
