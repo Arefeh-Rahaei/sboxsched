@@ -32,6 +32,7 @@ Run every script from this folder, for example `python step3_compare.py`.
 | Boomerang uniformity over the whole search (Section 3) | `step3_bu_all.py` | `step3_bu_all.txt` |
 | Table 2 (TentLogiX) | `sbox_tools.py` (`generate_s_box(0.18, 1.45)`) | |
 | Table 4 (S-box criteria and area) | `step3_compare.py`, `sbox_gates.py`, `step9_power_maps.py` | `step3_comparison.txt`, `step3_gates.txt`, `step9_power_maps.txt` |
+| Quadratic equations and branch numbers (Section 5.2) | `step16_algebraic.py` | `step16_algebraic.txt` |
 | Figure 1 (one update) | `fig_ksa_round.py` | `paper/fig_ksa_round.pdf` |
 | Section 5.4: key bits, avalanche, ablation | `step6_final_ksa.py`, `step6_extra_checks.py`, `step11_ablation_controls.py` | `step6_ksa_final.txt`, `step6_extra_checks.txt`, `step11_ablation_controls.txt` |
 | Figure 2 (key avalanche) | `step6_final_ksa.py`, then `step5_plot.py` | `step6_avalanche.csv`, `paper/fig_avalanche.pdf` |
