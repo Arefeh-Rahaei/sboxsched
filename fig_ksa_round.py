@@ -88,7 +88,7 @@ register(Y_D, [r"$w_1'$", r"$w_2'$", r"$w_3'$", r"$w_4'$"], fc="white")
 Y_ROT, Y_K1 = 6.85, 5.85
 step(Y_ROT, "2. Rotation")
 for j in range(4):
-    line([CX[j], CX[j]], [Y_D - 0.275, Y_ROT + 0.25])
+    arrow(CX[j], Y_D - 0.275, CX[j], Y_ROT + 0.25)
 box(X0 + W / 2, Y_ROT, W, 0.5, r"Rotate left by 61 bits ($\lll 61$)")
 arrow(X0 + W / 2, Y_ROT - 0.25, X0 + W / 2, Y_K1 + 0.275)
 ax.add_patch(Rectangle((X0, Y_K1 - 0.275), W, 0.55, fc=GRAY, ec="k", lw=1.0))
