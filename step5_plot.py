@@ -15,7 +15,7 @@ style = {  # color, marker, linestyle, width, label
     "ChaoticSCHED 14 S-boxes": ("tab:orange", "^", "-", 1.0, "ChaoticSCHED, heavy"),
     "ChaoticSCHED medium": ("tab:blue", "D", "-", 2.4, "ChaoticSCHED, medium (main design)"),
     "ChaoticSCHED light": ("tab:green", "v", "-", 1.0, "ChaoticSCHED, light"),
-    "medium, no reversal": ("tab:blue", None, "--", 1.0, "medium without bit reversal"),
+    "medium, no reversal": ("tab:blue", None, "--", 1.0, "ChaoticSCHED, medium, no reversal"),
 }
 plt.figure(figsize=(6.4, 4.4))
 for name in ["PRESENT-128", "Imdad et al.", "ChaoticSCHED full", "ChaoticSCHED 14 S-boxes", "ChaoticSCHED medium",
