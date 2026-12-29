@@ -1,0 +1,7 @@
+PRESENT-128            average: first RK >= 40/45/48%: None/None/None | slowest key bit reaches 45% at RK None (bit None); bits never reaching 45%: 128
+Imdad et al.           average: first RK >= 40/45/48%: 17/21/24 | slowest key bit reaches 45% at RK 27 (bit 44); bits never reaching 45%: 0
+full                   average: first RK >= 40/45/48%: 10/11/13 | slowest key bit reaches 45% at RK 14 (bit 13); bits never reaching 45%: 0
+heavy                  average: first RK >= 40/45/48%: 12/14/16 | slowest key bit reaches 45% at RK 17 (bit 11); bits never reaching 45%: 0
+medium                 average: first RK >= 40/45/48%: 13/15/17 | slowest key bit reaches 45% at RK 19 (bit 42); bits never reaching 45%: 0
+light                  average: first RK >= 40/45/48%: 18/22/25 | slowest key bit reaches 45% at RK 28 (bit 13); bits never reaching 45%: 0
+medium, no reversal    average: first RK >= 40/45/48%: 22/25/28 | slowest key bit reaches 45% at RK 27 (bit 1); bits never reaching 45%: 0
