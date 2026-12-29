@@ -1,0 +1,10 @@
+TentLogiX (new, x0=0.18, mu=1.45)        10 of 25
+TentLogiX (ePrint, x0=0.66, mu=4.5)      10 of 25
+Thakor et al. (chaos, JISA 2023)          9 of 25
+Bakr and Korany (chaos, IJT 2024)        11 of 25
+Ascon                                     0 of 25
+ICEPOLE                                   5 of 25
+PRIMATE                                  11 of 25
+Shamash                                   5 of 25
+inverse x^-1 XOR 7                       19 of 25
+inverse x^-1 XOR 3                       19 of 25
