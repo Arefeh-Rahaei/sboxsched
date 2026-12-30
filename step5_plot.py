@@ -11,11 +11,11 @@ data = {n: [float(r[j + 1]) for r in rows[1:]] for j, n in enumerate(names)}
 style = {  # color, marker, linestyle, width, label
     "PRESENT-128": ("k", "o", "-", 1.0, "PRESENT-128"),
     "Imdad et al.": ("tab:purple", "x", "-", 1.3, "Imdad et al."),
-    "ChaoticSCHED full": ("tab:red", "s", "-", 1.0, "ChaoticSCHED, full"),
-    "ChaoticSCHED 14 S-boxes": ("tab:orange", "^", "-", 1.0, "ChaoticSCHED, heavy"),
-    "ChaoticSCHED medium": ("tab:blue", "D", "-", 2.4, "ChaoticSCHED, medium (main design)"),
-    "ChaoticSCHED light": ("tab:green", "v", "-", 1.0, "ChaoticSCHED, light"),
-    "medium, no reversal": ("tab:blue", None, "--", 1.0, "ChaoticSCHED, medium, no reversal"),
+    "ChaoticSCHED full": ("tab:red", "s", "-", 1.0, "SboxSCHED, full"),
+    "ChaoticSCHED 14 S-boxes": ("tab:orange", "^", "-", 1.0, "SboxSCHED, heavy"),
+    "ChaoticSCHED medium": ("tab:blue", "D", "-", 2.4, "SboxSCHED, medium (main design)"),
+    "ChaoticSCHED light": ("tab:green", "v", "-", 1.0, "SboxSCHED, light"),
+    "medium, no reversal": ("tab:blue", None, "--", 1.0, "SboxSCHED, medium, no reversal"),
 }
 plt.figure(figsize=(6.4, 4.4))
 for name in ["PRESENT-128", "Imdad et al.", "ChaoticSCHED full", "ChaoticSCHED 14 S-boxes", "ChaoticSCHED medium",

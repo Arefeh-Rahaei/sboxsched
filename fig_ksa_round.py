@@ -1,4 +1,4 @@
-"""Figure 1: one update of ChaoticSCHED (medium version). Output: paper/fig_ksa_round.pdf (+ preview png)."""
+"""Figure 1: one update of SboxSCHED (medium version). Output: paper/fig_ksa_round.pdf (+ preview png)."""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -136,7 +136,7 @@ ax.text(X0 + W + 0.7, (Y_K2 + Y_TOP) / 2, "next\nupdate", ha="left", va="center"
 # ---------------- legend
 lx, ly = X0 + W / 2 + 0.25, 1.05
 box(lx + 0.2, ly + 0.6, 0.4, 0.28, "", fc=SBOX)
-ax.text(lx + 0.55, ly + 0.6, r"$S$: TentLogiX S-box;  $T$: six of them on bits 0–29", ha="left",
+ax.text(lx + 0.55, ly + 0.6, r"$S$: 5-bit S-box;  $T$: six of them on bits 0–29", ha="left",
         va="center", fontsize=FS_NOTE - 0.5)
 box(lx + 0.2, ly + 0.15, 0.4, 0.28, "", fc=REV, ls="--")
 ax.text(lx + 0.55, ly + 0.15, r"$R$: bit reversal of a 32-bit word", ha="left", va="center",

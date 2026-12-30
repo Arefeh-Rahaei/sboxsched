@@ -1,0 +1,21 @@
+1. First RK >= 45% (RK9 %), same R in all designs, 100 keys seed 11
+bit permutation                           Imdad   medium TentLogiX    medium PRIMATEs
+full 32-bit bit reversal (ours)        21 (23.0%)         15 (31.0%)         14 (31.6%)
+bit reversal inside each byte          10 (41.3%)         10 (42.3%)         10 (42.2%)
+byte-order reversal                    10 (42.9%)         10 (43.6%)         10 (44.3%)
+bit reversal inside each nibble        15 (23.4%)         13 (32.2%)         13 (33.0%)
+swap of 16-bit halves                  12 (35.2%)         10 (41.5%)         10 (42.2%)
+nibble-order reversal                  13 (33.6%)         12 (35.9%)         12 (36.8%)
+identity (no permutation)            None ( 7.6%)         25 (12.7%)         23 (13.5%)
+
+2. Table 6 row, medium with PRIMATEs
+zero key RK2-5 [29, 31, 32, 32]; one key RK2-5 [36, 30, 33, 34]; frequency test 99.9%; S(0) = 1
+frequency test on 10,000 other keys (seed 7): 99.26%
+
+3. Test vectors, medium with PRIMATEs
+key 00000000000000000000000000000000: RK1=0000000000000000 RK2=AE44210813B3DD8F RK3=1DEE9AD3D5825181 RK4=01EF6CFE515B4628 RK16=DCA9928ABA44E739 RK32=4C139513C6DC26FE
+key FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF: RK1=FFFFFFFFFFFFFFFF RK2=77B18C6313B3DD8F RK3=7B51652CC50670D5 RK4=B5843C7EEEA4B984 RK16=3B8B445A57B018F4 RK32=9EC332E8CBF92263
+key 00112233445566778899AABBCCDDEEFF: RK1=0011223344556677 RK2=D16E3A5BF5D5BBE9 RK3=6B505E16E6DC1890 RK4=9F4FC46E58ED4FAA RK16=DCDD00DC6E0B53F4 RK32=115C6BAC18589D1B
+
+4. MILP clauses for PRIMATEs: 132; weight/branch number (4.0, 2)
+PRIMATEs S-box: (1, 0, 25, 26, 17, 29, 21, 27, 20, 5, 4, 23, 14, 18, 2, 28, 15, 8, 6, 3, 13, 7, 24, 16, 30, 9, 31, 10, 22, 12, 11, 19)

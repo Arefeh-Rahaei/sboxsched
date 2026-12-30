@@ -1,7 +1,7 @@
 """Step 8c: combine the exact-pattern bounds (step8b) with the branch-number bounds (step8, cut runs).
 
 The exact model adds constraints to the branch-number model, so a lower bound of the latter is also a
-lower bound of the former. For the inverse S-box, the branch-number model is the TentLogiX model with
+lower bound of the former. For the inverse and PRIMATEs S-boxes, the branch-number model is the TentLogiX model with
 weight 4 instead of 3 (both have branch number 2 and all S-boxes in a version have the same weight), so
 its bounds are 4/3 of the TentLogiX ones. Lower bounds: maximum of all valid bounds, made monotone and
 closed under sums of shorter runs. Upper bounds: cost of the best solution found by the exact model for
@@ -19,7 +19,9 @@ ROWS = [("PRESENT-128", None, "step8_parts/part1.txt", 1.0),
         ("Imdad et al., byte R", "step8b_parts/ex7.txt", "step8_parts/cut5.txt", 1.0),
         ("Medium, byte R", "step8b_parts/ex8.txt", "step8_parts/cut6.txt", 1.0),
         ("Medium, inverse", "step8b_parts/ex9.txt", "step8_parts/cut2.txt", 4 / 3),
-        ("Full, inverse", "step8b_parts/ex10.txt", "step8_parts/cut3.txt", 4 / 3)]
+        ("Full, inverse", "step8b_parts/ex10.txt", "step8_parts/cut3.txt", 4 / 3),
+        ("Medium, PRIMATEs", "step8b_parts/ex11.txt", "step8_parts/cut2.txt", 4 / 3),
+        ("Full, PRIMATEs", "step8b_parts/ex12.txt", "step8_parts/cut3.txt", 4 / 3)]
 
 
 def parse(fn):

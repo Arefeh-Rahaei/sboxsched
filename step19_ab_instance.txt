@@ -1,0 +1,2 @@
+Shamash XOR 5: DU 2 NL 12 BU 2 deg 2 weight 4 BN 2 | S-box 63.33 GE | medium: first RK>=45% 14, KS 704.3 GE, cipher 1.334x, depth 13, area x delay 2.89
+PRIMATE XOR 0: DU 2 NL 12 BU 2 deg 2 weight 4 BN 2 | S-box 48.01 GE | medium: first RK>=45% 14, KS 581.7 GE, cipher 1.269x, depth 13, area x delay 2.75

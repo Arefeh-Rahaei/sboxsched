@@ -98,7 +98,8 @@ def clauses(sb, n, seed=1, tries=40):
     return cubes
 
 
-SBOXES = {"P": (PRESENT_SBOX, 4), "T": (NEW_SBOX, 5), "I": (INV7, 5)}
+from step3_compare import SBOXES as _CMP
+SBOXES = {"P": (PRESENT_SBOX, 4), "T": (NEW_SBOX, 5), "I": (INV7, 5), "A": (_CMP["PRIMATE"], 5)}
 INFO = {k: ddt_stats(sb, n) for k, (sb, n) in SBOXES.items()}      # (weight, branch number)
 CLAUSES = {}
 
@@ -256,7 +257,9 @@ SCHEMES = {"PRESENT-128": ("present", "full", (), "P"),
            "Imdad et al., byte-bit R": ("imdad", "byte-bits", (), "P"),
            "medium, byte-bit R": ("cs", "byte-bits", (2,), "T"),
            "medium, inverse S-box": ("cs", "full", (2,), "I"),
-           "full, inverse S-box": ("cs", "full", (2, 3, 4), "I")}
+           "full, inverse S-box": ("cs", "full", (2, 3, 4), "I"),
+           "medium, PRIMATEs S-box": ("cs", "full", (2,), "A"),
+           "full, PRIMATEs S-box": ("cs", "full", (2, 3, 4), "A")}
 
 
 def real_update(scheme, rev, blocks, kind):

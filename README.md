@@ -1,6 +1,8 @@
-# TentLogiX: chaos-based and algebraic 5-bit S-boxes in PRESENT-128 key schedules
+# SboxSCHED: S-box layers for diffusion and related-key strength in the PRESENT-128 key schedule
 
-Code and results for the paper by Arefeh Rahaei and Maha Allouzi (Kent State University).
+Code and results for the paper by Arefeh Rahaei and Maha Allouzi (Kent State University), which also
+presents the TentLogiX S-box. The key schedule SboxSCHED was called ChaoticSCHED in earlier versions;
+the code keeps the old function names (for example `chaotic_update`).
 Every table and figure of the paper can be reproduced with the scripts below. Each script writes
 its results to the text or CSV file named in its header; the files in this repository are the
 outputs used in the paper.
@@ -21,7 +23,7 @@ Run every script from this folder, for example `python step3_compare.py`.
 | File | Content |
 |---|---|
 | `sbox_tools.py` | tent-logistic S-box generator and all S-box criteria (DU, NL, BU, degree, SAC, BIC-SAC) |
-| `ksa.py` | PRESENT-80/128, the design of Imdad et al. (2022) and all versions of ChaoticSCHED, with inverses |
+| `ksa.py` | PRESENT-80/128, the design of Imdad et al. (2022) and all versions of SboxSCHED, with inverses |
 | `sbox_gates.py` | Yosys/ABC synthesis of an S-box into two-input gates and its area in gate equivalents |
 
 ## Tables and figures
@@ -34,25 +36,28 @@ Run every script from this folder, for example `python step3_compare.py`.
 | Table 4 (S-box criteria and area) | `step3_compare.py`, `sbox_gates.py`, `step9_power_maps.py` | `step3_comparison.txt`, `step3_gates.txt`, `step9_power_maps.txt` |
 | Quadratic equations and branch numbers (Section 5.2) | `step16_algebraic.py` | `step16_algebraic.txt` |
 | Figure 1 (one update) | `fig_ksa_round.py` | `paper/fig_ksa_round.pdf` |
-| Section 5.4: key bits, avalanche, ablation | `step6_final_ksa.py`, `step6_extra_checks.py`, `step11_ablation_controls.py` | `step6_ksa_final.txt`, `step6_extra_checks.txt`, `step11_ablation_controls.txt` |
+| Section 5.4: key bits, avalanche, ablation | `step6_final_ksa.py`, `step6_extra_checks.py`, `step11_ablation_controls.py`, `step17_worst_bit.py` | `step6_ksa_final.txt`, `step6_extra_checks.txt`, `step11_ablation_controls.txt`, `step17_worst_bit.txt` |
+| Section 5.4: PRIMATEs instance (bit permutations, special keys, frequency test) | `step20_primates_checks.py` | `step20_primates_checks.txt` |
 | Figure 2 (key avalanche) | `step6_final_ksa.py`, then `step5_plot.py` | `step6_avalanche.csv`, `paper/fig_avalanche.pdf` |
 | Table 5 (bit permutations) and the key pair of Imdad et al. | `step7_imdad_sensitivity.py`, `step7b_reversal_all.py` | `step7_imdad_sensitivity.txt`, `step7b_reversal_all.txt` |
 | Table 6 (special keys and statistical tests) | `step13_table6.py`, `step12_special_freq.py` | `step13_table6.txt`, `step12_special_freq.txt` |
 | Table 7 (related-key bounds) | `step8b_related_key_exact.py`, `step8_related_key.py`, then `step8c_combine.py` | `step8b_parts/`, `step8_parts/`, `step8c_combined.txt` |
-| Table 8 (area, depth, area x delay, avalanche) | `step6_final_ksa.py`, `step7c_depth.py`, `step10_inverse_ksa.py`, `step14_depth_inverse.py` | `step6_ksa_final.txt`, `step7c_depth.txt`, `step10_inverse_ksa.txt`, `step14_depth_inverse.txt` |
-| Tables A.1 and A.2 (test vectors), register after each step | `step6_extra_checks.py`, `step15_vectors_inverse.py` | `step6_test_vectors_medium.txt`, `step15_vectors_inverse.txt` |
+| Table 8 (area, depth, area x delay, avalanche) | `step6_final_ksa.py`, `step7c_depth.py`, `step10_inverse_ksa.py`, `step14_depth_inverse.py`, `step19_ab_instance.py` | `step6_ksa_final.txt`, `step7c_depth.txt`, `step10_inverse_ksa.txt`, `step14_depth_inverse.txt`, `step19_ab_instance.txt` |
+| One-bit to one-bit transitions (Section 5.5) | `step18_one_bit.py` | `step18_one_bit.txt` |
+| Tables A.1 and A.2 (test vectors: TentLogiX, PRIMATEs), register after each step, vectors with x^-1 XOR 7 | `step6_extra_checks.py`, `step21_vectors_primates.py`, `step15_vectors_inverse.py` | `step6_test_vectors_medium.txt`, `step21_vectors_primates.txt`, `step15_vectors_inverse.txt` |
 
 `step8_related_key.py` is the earlier related-key model with branch-number constraints only;
 `step8b_related_key_exact.py` imports from it and adds the exact S-box difference patterns.
 Run `python step8b_related_key_exact.py check` for its self-checks, and, for example,
-`python step8b_related_key_exact.py "medium" 16 900 out.txt` for the bounds of one key schedule
-(16 updates, 900 s per MILP run).
+`python step8b_related_key_exact.py "medium, PRIMATEs S-box" 16 900 out.txt` for the bounds of one key
+schedule (16 updates, 900 s per MILP run).
 
 ## Random seeds
 
 All random choices use fixed seeds: 11 for the key-avalanche keys, 2026 for the statistical tests
 and the random-permutation baseline, 5 and 3 for the key-bit checks, 1 for the search statistics,
-2412 for the random S-boxes of the ablation, and 7 for the model checks of the related-key script.
+2412 for the random S-boxes of the ablation, and 7 for the model checks of the related-key script and
+the 10,000-key frequency test of the PRIMATEs instance.
 
 ## Notes
 
