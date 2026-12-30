@@ -1,0 +1,6 @@
+Imdad et al.             dK12 = e118,119  r= 8: 24  [1 s]
+Imdad et al.             dK12 = e118,119  r=12: >= 34.00 (best 38.0)  [600 s]
+Imdad et al.             dK12 = e118,119  r=16: >= 32.00 (best 70.0)  [600 s]
+Imdad et al.             dK13 = e117,121  r= 8: 30  [16 s]
+Imdad et al.             dK13 = e117,121  r=12: >= 34.00 (best 52.0)  [600 s]
+Imdad et al.             dK13 = e117,121  r=16: >= 36.00 (best 78.0)  [600 s]

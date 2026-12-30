@@ -1,0 +1,5 @@
+medium                   dK12 = e118,119  r= 8: 30  [24 s]
+medium                   dK12 = e118,119  r=12: >= 30.00 (best 54.0)  [600 s]
+medium                   dK12 = e118,119  r=16: >= 30.00 (best 138.0)  [600 s]
+medium                   dK13 = e117,121  r= 8: 42  [188 s]
+medium                   dK13 = e117,121  r=12: >= 33.00 (best 66.0)  [601 s]

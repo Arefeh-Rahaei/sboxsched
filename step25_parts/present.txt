@@ -1,0 +1,6 @@
+PRESENT-128              dK12 = e118,119  r= 8: 0  [0 s]
+PRESENT-128              dK12 = e118,119  r=12: 0  [0 s]
+PRESENT-128              dK12 = e118,119  r=16: 0  [0 s]
+PRESENT-128              dK13 = e117,121  r= 8: 0  [0 s]
+PRESENT-128              dK13 = e117,121  r=12: 0  [0 s]
+PRESENT-128              dK13 = e117,121  r=16: 0  [0 s]
