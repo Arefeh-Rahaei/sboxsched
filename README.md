@@ -42,7 +42,7 @@ Run every script from this folder, for example `python step3_compare.py`.
 | Table 5 (bit permutations) and the key pair of Imdad et al. | `step7_imdad_sensitivity.py`, `step7b_reversal_all.py` | `step7_imdad_sensitivity.txt`, `step7b_reversal_all.txt` |
 | Table 6 (special keys and statistical tests) | `step13_table6.py`, `step12_special_freq.py` | `step13_table6.txt`, `step12_special_freq.txt` |
 | Table 7 (related-key bounds) | `step8b_related_key_exact.py`, `step8_related_key.py`, then `step8c_combine.py` | `step8b_parts/`, `step8_parts/`, `step8c_combined.txt` |
-| Table 8 (area, depth, area x delay, avalanche) | `step6_final_ksa.py`, `step7c_depth.py`, `step10_inverse_ksa.py`, `step14_depth_inverse.py`, `step19_ab_instance.py` | `step6_ksa_final.txt`, `step7c_depth.txt`, `step10_inverse_ksa.txt`, `step14_depth_inverse.txt`, `step19_ab_instance.txt` |
+| Table 8 (area, depth, area x delay, avalanche) | `step6_final_ksa.py`, `step7c_depth.py`, `step10_inverse_ksa.py`, `step14_depth_inverse.py`, `step19_ab_instance.py`, `step23_depth_primates.py` | `step6_ksa_final.txt`, `step7c_depth.txt`, `step10_inverse_ksa.txt`, `step14_depth_inverse.txt`, `step19_ab_instance.txt`, `step23_depth_primates.txt` |
 | One-bit to one-bit transitions (Section 5.5) | `step18_one_bit.py` | `step18_one_bit.txt` |
 | Tables A.1 and A.2 (test vectors: TentLogiX, PRIMATEs), register after each step, vectors with x^-1 XOR 7 | `step6_extra_checks.py`, `step21_vectors_primates.py`, `step15_vectors_inverse.py` | `step6_test_vectors_medium.txt`, `step21_vectors_primates.txt`, `step15_vectors_inverse.txt` |
 

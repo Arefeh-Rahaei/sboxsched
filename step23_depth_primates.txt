@@ -1,0 +1,5 @@
+PRIMATEs S-box 48.01 GE. Version: S-boxes per update, KS logic (model), cipher area (rel.), depth, area x delay (rel.), netlist area
+light    2 S-boxes  KS   293.7 GE  cipher 1.116x  depth  6  area x delay 1.12  (netlist 304.9 GE)
+medium   8 S-boxes  KS   581.7 GE  cipher 1.269x  depth 13  area x delay 2.75  (netlist 628.5 GE)
+heavy   14 S-boxes  KS   869.8 GE  cipher 1.422x  depth 16  area x delay 3.79  (netlist 939.2 GE)
+full    20 S-boxes  KS  1157.8 GE  cipher 1.575x  depth 16  area x delay 4.20  (netlist 1262.5 GE)
