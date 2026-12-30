@@ -65,6 +65,8 @@ the 10,000-key frequency test of the PRIMATEs instance.
   another evaluation order can give other S-boxes. Table 2 of the paper gives the final S-box as a table.
 - The synthesis results come from a heuristic mapping (best of one to four ABC passes); other tool
   versions can give slightly different areas.
+- The inverse function in Table 4 and in the key schedule is x^-1 XOR 7 (area on the line `c =  7` of
+  `step9_power_maps.txt`, the smallest of the eight constants without fixed or opposite fixed points).
 - The design of Imdad et al. is implemented from the description in their paper, with two assumed
   details (the golden-ratio constant and the exact bit reversal); see Section 5.1 of the paper.
 
