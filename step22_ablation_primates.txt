@@ -1,0 +1,9 @@
+First round key with >= 45% key avalanche (RK9 %), 100 keys seed 11, all 128 key bits
+configuration                                                   TentLogiX       PRIMATEs
+Imdad et al. (PRESENT layer on w2, no S-boxes after rotation)     21 (23.0%)     21 (23.0%)
+5-bit layer T on w2, no S-boxes after rotation                 16 (28.6%)     16 (29.1%)
+PRESENT layer on w2 + two 5-bit S-boxes after rotation         18 (26.3%)     17 (26.8%)
+medium (layer T on w2 + two 5-bit S-boxes after rotation)      15 (31.0%)     14 (31.6%)
+light                                                          22 (17.3%)     21 (18.0%)
+heavy                                                          14 (33.5%)     14 (33.7%)
+full                                                           11 (39.6%)     11 (39.5%)

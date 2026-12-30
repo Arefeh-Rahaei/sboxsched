@@ -37,7 +37,7 @@ Run every script from this folder, for example `python step3_compare.py`.
 | Quadratic equations and branch numbers (Section 5.2) | `step16_algebraic.py` | `step16_algebraic.txt` |
 | Figure 1 (one update) | `fig_ksa_round.py` | `paper/fig_ksa_round.pdf` |
 | Section 5.4: key bits, avalanche, ablation | `step6_final_ksa.py`, `step6_extra_checks.py`, `step11_ablation_controls.py`, `step17_worst_bit.py` | `step6_ksa_final.txt`, `step6_extra_checks.txt`, `step11_ablation_controls.txt`, `step17_worst_bit.txt` |
-| Section 5.4: PRIMATEs instance (bit permutations, special keys, frequency test) | `step20_primates_checks.py` | `step20_primates_checks.txt` |
+| Section 5.4: PRIMATEs instance (bit permutations, special keys, frequency test, ablation) | `step20_primates_checks.py`, `step22_ablation_primates.py` | `step20_primates_checks.txt`, `step22_ablation_primates.txt` |
 | Figure 2 (key avalanche) | `step6_final_ksa.py`, then `step5_plot.py` | `step6_avalanche.csv`, `paper/fig_avalanche.pdf` |
 | Table 5 (bit permutations) and the key pair of Imdad et al. | `step7_imdad_sensitivity.py`, `step7b_reversal_all.py` | `step7_imdad_sensitivity.txt`, `step7b_reversal_all.txt` |
 | Table 6 (special keys and statistical tests) | `step13_table6.py`, `step12_special_freq.py` | `step13_table6.txt`, `step12_special_freq.txt` |
