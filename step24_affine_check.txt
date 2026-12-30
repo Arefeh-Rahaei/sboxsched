@@ -1,0 +1,4 @@
+Key bits that enter the round keys only affinely (same difference for 8 random keys, seed 5)
+   heavy (TentLogiX)      0
+   medium, PRIMATEs       0
+   medium, x^-1 XOR 7     0
